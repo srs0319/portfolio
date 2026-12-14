@@ -526,17 +526,6 @@
     transition:background .2s ease, color .2s ease;
   }
   .contact-links a:hover{background:var(--ink); color:#fff;}
-  .work-modes-section{margin-top:52px; padding-top:36px; border-top:1px solid var(--line);}
-  .work-modes-kicker{font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:700; margin-bottom:20px;}
-  .work-modes-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
-  .work-mode-card{
-    background:rgba(255,255,255,.78); border:1px solid rgba(17,24,39,.12); border-radius:10px;
-    padding:22px 24px; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-  }
-  .work-mode-num{display:block; font-size:11px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; color:#b45309; margin-bottom:8px;}
-  .work-mode-card h3{font-size:16px; font-weight:700; line-height:1.35; color:var(--ink); margin-bottom:10px;}
-  .work-mode-card p{font-size:13px; line-height:1.65; color:var(--muted); margin:0;}
-  @media(max-width:760px){.work-modes-grid{grid-template-columns:1fr; gap:14px;} .work-mode-card{padding:18px 20px;}}
   .footer-grid{display:flex; justify-content:space-between; align-items:center; gap:24px; margin-top:64px; padding-top:32px; border-top:1px solid var(--line); flex-wrap:wrap;}
   .footer-col h4{font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:14px;}
   .footer-logo{height:40px; width:auto; display:block;}
@@ -936,27 +925,6 @@
       <div class="contact-links">
         <a href="mailto:srs0319@gmail.com?subject=Intro%20%2F%20Pilot%20Brief%20%E2%80%94%20Rome%20Ye">預約 15 分鐘聊聊 / 專案提案</a>
         <a href="https://www.linkedin.com/in/rome-ye/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/srs0319" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-    <div class="work-modes-section">
-      <div class="work-modes-kicker">How We Can Work Together · 合作模式</div>
-      <div class="work-modes-grid">
-        <div class="work-mode-card">
-          <span class="work-mode-num">01 · Full-Time Lead</span>
-          <h3>全職主導（遠端／亞太跨區）</h3>
-          <p>擔任 Brand Storytelling、Product Marketing 或 APAC GTM 主導角色；支援台灣遠端，或泰國／日本 Relocation。</p>
-        </div>
-        <div class="work-mode-card">
-          <span class="work-mode-num">02 · 2–4 Week Pilot</span>
-          <h3>2–4 週 GTM 與 SEO/GEO 專案試跑</h3>
-          <p>短期專案試跑，協助重構產品敘事、官網轉換漏斗、AEO/GEO 搜尋能見度或國際展會發表素材。</p>
-        </div>
-        <div class="work-mode-card">
-          <span class="work-mode-num">03 · AI Workflow Setup</span>
-          <h3>AI 內容與工作流建置</h3>
-          <p>為精實團隊建置「人工把關＋AI 生成」的內容與輕量 CRM 工作流，不需龐大編制即可持續產出。</p>
-        </div>
       </div>
     </div>
     <div class="footer-grid">
@@ -997,7 +965,6 @@
           '.experience-intro': '從把技術講成第一線說得出口的話，到設計流程、推動區域 GTM，再到建置 AI 工作流；每一段經歷都在回答同一個問題：怎麼讓人真的願意用。',
           '#skills h2': '能力交集：懂技術、講得清楚、做得出來',
           '#contact h2': '一起聊聊<br>下一個挑戰',
-          '.work-modes-kicker': '合作模式 · How We Can Work Together',
           '.work-cat-planning .category-name': '技術轉譯與產品',
           '.work-cat-planning .work-category-sub': '把新技術講清楚、做出來 · Tech Translation &amp; Product',
           '.work-cat-marketing .category-name': '行銷策劃與 GTM',
@@ -1093,14 +1060,7 @@
             'SEO/GEO', '展會 GTM', 'APAC 在地化', 'LinkedIn 廣告',
             '展位設計', '影片剪輯', '手冊排版', '優先順序判斷'
           ],
-          '.contact-links a': ['預約 15 分鐘聊聊 / 專案提案', 'LinkedIn', 'GitHub'],
-          '.work-mode-num': ['01 · Full-Time Lead', '02 · 2–4 Week Pilot', '03 · AI Workflow Setup'],
-          '.work-mode-card h3': ['全職主導（遠端／亞太跨區）', '2–4 週 GTM 與 SEO/GEO 專案試跑', 'AI 內容與工作流建置'],
-          '.work-mode-card p': [
-            '擔任 Brand Storytelling、Product Marketing 或 APAC GTM 主導角色；支援台灣遠端，或泰國／日本 Relocation。',
-            '短期專案試跑，協助重構產品敘事、官網轉換漏斗、AEO/GEO 搜尋能見度或國際展會發表素材。',
-            '為精實團隊建置「人工把關＋AI 生成」的內容與輕量 CRM 工作流，不需龐大編制即可持續產出。'
-          ]
+          '.contact-links a': ['預約 15 分鐘聊聊 / 專案提案', 'LinkedIn']
         }
       },
       en: {
@@ -1119,7 +1079,6 @@
           '.experience-intro': 'From making technology easy for frontline teams to explain, to designing processes, leading regional GTM, and building AI workflows—every chapter answers the same question: how do you make people genuinely want to use it?',
           '#skills h2': 'Where It Intersects: Understand Tech, Explain It, Build It',
           '#contact h2': 'Let\'s talk about<br>the next challenge.',
-          '.work-modes-kicker': 'How We Can Work Together',
           '.work-cat-planning .category-name': 'Tech Translation &amp; Product',
           '.work-cat-planning .work-category-sub': 'Explaining new tech clearly, and building it',
           '.work-cat-marketing .category-name': 'Brand, Marketing &amp; GTM',
@@ -1215,14 +1174,7 @@
             'SEO/GEO', 'Trade Show GTM', 'APAC Localization', 'LinkedIn Ads',
             'Booth Design', 'Video Editing', 'Brochure Layout', 'Prioritization'
           ],
-          '.contact-links a': ['Email for a 15-min Intro / Pilot Brief', 'LinkedIn', 'GitHub'],
-          '.work-mode-num': ['01 · Full-Time Lead', '02 · 2–4 Week Pilot', '03 · AI Workflow Setup'],
-          '.work-mode-card h3': ['Full-Time Lead (Remote / Relocation)', '2–4 Week GTM &amp; SEO/GEO Pilot', 'AI Content &amp; Workflow Setup'],
-          '.work-mode-card p': [
-            'Brand Storytelling, Product Marketing, and APAC GTM for teams hiring Taiwan-eligible remote or relocating to Thailand / Japan.',
-            'Focused sprint to restructure product narrative, conversion funnels, AEO/GEO search visibility, or international trade-show launch assets.',
-            'Build human-in-the-loop AI content pipelines and lightweight internal CRM workflows for lean teams—without hiring a large department.'
-          ]
+          '.contact-links a': ['Email for a 15-min Intro / Pilot Brief', 'LinkedIn']
         }
       }
     };
